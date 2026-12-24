@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8f3" />
+    <meta name="description" content="Một tấm thiệp sinh nhật nhỏ, dành riêng cho em." />
+    <title>Mừng sinh nhật em</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;600&family=Nunito+Sans:wght@400;500;600;700&display=swap&subset=vietnamese" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+    <!-- Nội dung và ảnh mẫu nằm trực tiếp trong HTML/public/images để dễ thay. -->
+    <main id="main">
+      <section class="hero story-section" id="top" aria-labelledby="hero-title">
+        <figure class="hero__image">
+          <img src="/images/hero-photo.webp" alt="Chân dung em trong ánh sáng dịu bên cửa sổ" fetchpriority="high" />
+        </figure>
+        <div class="hero__copy">
+          <h1 id="hero-title">Chúc mừng<br />sinh nhật em</h1>
+          <span class="hero__flourish" aria-hidden="true"><i></i><b>✧</b></span>
+          <p class="hero__subtitle">Chúc em một tuổi mới thật nhiều<br />niềm vui, bình yên và hạnh phúc.</p>
+        </div>
+      </section>
+
+      <section class="memory story-section" id="ky-niem" aria-labelledby="memory-title">
+        <figure class="memory__image">
+          <img src="/images/memory-photo.webp" alt="Một kỷ niệm bên mặt nước lúc hoàng hôn" loading="lazy" />
+        </figure>
+        <div class="memory__copy">
+          <h2 id="memory-title">Một kỷ niệm<br />đáng nhớ</h2>
+          <span class="memory__flourish" aria-hidden="true"></span>
+          <p>Anh vẫn nhớ lần mình cùng ngồi ngắm hoàng hôn, em kể thật nhiều về những ước mơ của mình.</p>
+          <p>Khoảnh khắc ấy giản dị thôi, nhưng khi nghĩ lại vẫn thấy thật ấm áp.</p>
+        </div>
+      </section>
+
+      <section class="letter story-section" aria-label="Lá thư sinh nhật">
+        <div class="letter__stage">
+          <button class="letter__trigger" type="button" aria-expanded="false" aria-controls="letter-content">
+            <span class="letter__envelope" aria-hidden="true">
+              <span class="letter__envelope-back"></span>
+              <span class="letter__envelope-front"></span>
+              <span class="letter__envelope-flap"></span>
+              <span class="letter__seal">♡</span>
+            </span>
+            <span class="letter__open-label">Mở thư</span>
+          </button>
+          <article class="letter__sheet" id="letter-content">
+            <h2 id="letter-title" tabindex="-1">Gửi em,</h2>
+            <p>Cảm ơn em vì đã luôn là một phần thật đặc biệt trong cuộc sống của anh. Anh mong em luôn giữ được nụ cười, sự nhẹ nhàng và những điều tốt đẹp vốn có.</p>
+            <p>Và mong anh vẫn sẽ được đồng hành cùng em thật lâu nữa.</p>
+            <span class="letter__sign" aria-hidden="true">♡</span>
+          </article>
+          <svg class="letter__sprig" viewBox="0 0 150 170" aria-hidden="true">
+            <path d="M15 158C43 121 63 91 108 20" />
+            <path d="M37 128C18 126 13 111 16 101C34 103 44 113 37 128Z" />
+            <path d="M53 102C41 83 46 70 54 65C68 79 69 91 53 102Z" />
+            <path d="M72 72C70 52 79 42 90 42C96 60 88 71 72 72Z" />
+            <path d="M91 43C91 26 101 15 112 17C114 34 104 43 91 43Z" />
+            <path d="M24 145C9 147 3 138 3 129C18 127 27 133 24 145Z" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="wish story-section" id="uoc-nguyen" aria-labelledby="wish-interaction-title">
+        <div class="wish__copy">
+          <div class="wish__ornament" aria-hidden="true"><i></i><span>✦</span><i></i></div>
+          <h2 id="wish-interaction-title">Ước một điều nhé</h2>
+        </div>
+        <div class="cake" aria-hidden="true">
+          <img class="cake__art" src="/images/birthday-cake.webp" alt="" loading="lazy" />
+          <span class="cake__flame"></span>
+        </div>
+        <button class="wish__button" type="button" aria-describedby="wish-result" aria-pressed="false">Thổi nến</button>
+        <p class="wish__result" id="wish-result" aria-live="polite"></p>
+      </section>
+
+      <dialog class="gacha" aria-labelledby="gacha-title">
+        <button class="gacha__close" type="button" aria-label="Đóng hộp quà">×</button>
+        <p class="gacha__eyebrow">Một món quà dành riêng cho em</p>
+        <div class="gacha__box" aria-hidden="true">
+          <span class="gacha__lid"></span>
+          <span class="gacha__body"></span>
+          <span class="gacha__ribbon"></span>
+          <span class="gacha__bow">✦</span>
+        </div>
+        <div class="gacha__rewards" hidden>
+          <h2 id="gacha-title">Em nhận được…</h2>
+          <ul>
+            <li>
+              <span class="reward-orb reward-orb--star" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="m24 5 4.7 13.3L42 23l-13.3 4.7L24 41l-4.7-13.3L6 23l13.3-4.7L24 5Z"/><circle cx="35.5" cy="11.5" r="2"/><circle cx="11" cy="34" r="1.5"/></svg>
+              </span>
+              <span class="reward-name">May mắn</span>
+            </li>
+            <li>
+              <span class="reward-orb reward-orb--heart" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M24 39S7 29.4 7 17.8C7 9.1 18 6.6 24 15c6-8.4 17-5.9 17 2.8C41 29.4 24 39 24 39Z"/><path class="reward-orb__shine" d="M14 17c.7-2.2 2.5-3.2 4.5-3.1"/></svg>
+              </span>
+              <span class="reward-name">Thương yêu</span>
+            </li>
+            <li>
+              <span class="reward-orb reward-orb--gem" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="m15 7 18 0 9 11-18 24L6 18 15 7Z"/><path d="m15 7 3 11h12l3-11M6 18h36M18 18l6 24 6-24"/></svg>
+              </span>
+              <span class="reward-name">Điều ước</span>
+            </li>
+          </ul>
+        </div>
+        <p class="gacha__status" aria-live="polite">Đang mở quà…</p>
+      </dialog>
+
+      <section class="closing story-section" aria-labelledby="closing-title">
+        <span class="closing__heart" aria-hidden="true">♡</span>
+        <h2 id="closing-title">Chúc em tuổi mới luôn hạnh phúc,<br />trọn vẹn với những điều em yêu thương.</h2>
+        <span class="closing__sprig" aria-hidden="true">✳　♧　✳</span>
+      </section>
+    </main>
+
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch({headless:true});
+const page = await browser.newPage({viewport:{width:390,height:844}});
+await page.goto('http://127.0.0.1:5173',{waitUntil:'networkidle'});
+await page.locator('#scene-2').evaluate(el => el.scrollIntoView({block:'start',behavior:'instant'}));
+await page.waitForTimeout(500);
+console.log(await page.evaluate(() => Object.fromEntries(['#scene-2','.letter-inner','.letter-stage','.letter-stage h2','.envelope','.env-paper'].map(selector => { const el=document.querySelector(selector); const r=el.getBoundingClientRect(); return [selector,{top:r.top,bottom:r.bottom,height:r.height,cssHeight:getComputedStyle(el).height}]}))));
+console.log(await page.evaluate(() => ({y:scrollY,innerHeight,svh:document.querySelector('#scene-2').getBoundingClientRect().height})));
+await page.screenshot({path:'.backup/letter-aligned.png'});
+await browser.close();
